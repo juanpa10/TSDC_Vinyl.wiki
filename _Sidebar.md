@@ -1,5 +1,5 @@
 ### Inception
-* [Backlog](https://github.com/FelipeRivera/ABCALL/wiki/Historias-de-arquitectura)
+* [Backlog](https://github.com/juanpa10/TSDC_Vinyl/wiki/Backlog)
 * [Weeeklys Inception]
 * [Diseño de UI]
 ----------
