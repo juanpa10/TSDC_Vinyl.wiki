@@ -11,7 +11,7 @@ Fecha / Hora | Lunes 07 de octubre de 2024, 6:40 pm |
 **Objetivos**    |Definir el contrato y los acuerdos del equipo|
 |                |Alinear los compromisos de la entrega de la semana, definir los compromisos y los responsables en la especificación de las historias de usuario |
 **Compromisos**  |Creación del repositorio en GitHub, el proyecto y configuración del tablero,
-|                |Diseño UI de la aplicación
+|                |Diseño UX/UI de la aplicación
 |                |Especificación de las historias de usuario 
 |                |Configuración del proyecto en Heroku|
 |                |Documentación de la Wiki|
