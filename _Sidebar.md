@@ -1,6 +1,6 @@
 ### Inception
 * [Backlog](https://github.com/juanpa10/TSDC_Vinyl/wiki/Backlog)
-* [Weeeklys Inception](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-Inception)
+* [Weeeklys Inception](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeklys-Inception)
 * [Diseño de UX/UI]
 * [Retrospectiva]
 ----------
