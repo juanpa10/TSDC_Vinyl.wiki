@@ -1,6 +1,6 @@
 ### Inception
 * [Backlog](https://github.com/juanpa10/TSDC_Vinyl/wiki/Backlog)
-* [Weeeklys Inception]
+* [Weeeklys Inception](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-Inception)
 * [Diseño de UI]
 ----------
 ### Sprint 01
