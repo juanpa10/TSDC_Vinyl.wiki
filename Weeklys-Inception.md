@@ -4,7 +4,10 @@ La reunión semanal se tendra los lunes a las 6:40 pm por Slack
 
 Fecha |07/10/2024 |
 ------|-|
-Participantes| Karen Tarazona |
+Participantes|Felipe Rivera      
+|            |Juan Pablo Camacho |
+|            |Karen Tarazona|
+|            |Willian Piarpuzan |
 Objetivo ||
 Compromisos ||
 Video||
