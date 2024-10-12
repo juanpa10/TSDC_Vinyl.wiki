@@ -5,11 +5,11 @@
 * [Retrospectiva Inception](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-Inception)
 ----------
 ### Sprint 01
-* [Weeeklys sprint 01]
-* [Retrospectiva sprint 01]
+* [Weeeklys sprint 01](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-sprint-01)
+* [Retrospectiva sprint 01](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-01)
 ----------
 ### Sprint 02
-* [Weeeklys sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-sprint-01)
+* [Weeeklys sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-sprint-02)
 * [Retrospectiva sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-02)
 ----------
 ### Sprint 03
