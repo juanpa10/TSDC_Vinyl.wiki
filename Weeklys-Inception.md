@@ -19,7 +19,7 @@ Fecha / Hora | Lunes 07 de octubre de 2024, 6:40 pm |
 
 ________________________________________________________________________________________________________________________________________________________
 
-## Bitacora Weekly meeting 01
+## Bitacora Weekly meeting 02
 
 Fecha / Hora / Lugar | Lunes 14 de octubre de 2024, 6:40 pm, por Slack|
 ------|-|
@@ -27,11 +27,10 @@ Fecha / Hora / Lugar | Lunes 14 de octubre de 2024, 6:40 pm, por Slack|
 |                |Juan Pablo Camacho |
 |                |Karen Tarazona|
 |                |Willian Piarpuzan |
-**Objetivos**    |Definir el contrato y los acuerdos del equipo|
-|                |Alinear los compromisos de la entrega de la semana, definir los compromisos y los responsables en la especificación de las historias de usuario |
-**Compromisos**  |Creación del repositorio en GitHub, el proyecto y configuración del tablero,
-|                |Diseño UX/UI de la aplicación
-|                |Especificación de las historias de usuario 
-|                |Configuración del proyecto en Heroku|
-|                |Documentación de la Wiki|
+**Objetivos**    |Definir tareas pendientes para finalizar la entrega 1, realizar la estimación de las historias de usuario y realizar retrospectiva|
+**Compromisos**  |Unificar formato de redacción de las HU|
+|                |Realizar tasking de HUs|
+|                |Realizar la estimación de HUs| 
+|                |Asignación de HU a milestones|
+|                |Realizar retrospectiva se la iteración de inception|
 
