@@ -1,3 +1,3 @@
 Retrospectiva Inception
 
-(Tablero Miro Retrospectiva)[https://miro.com/app/board/uXjVLQwbO6I=/]
+[ablero Miro Retrospectiva](https://miro.com/app/board/uXjVLQwbO6I=/)
