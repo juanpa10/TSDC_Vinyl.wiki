@@ -1,11 +1,11 @@
 Sprint 01
 
-HU  | Nombre |
---- |--------|
+HU  | Nombre | Dev |
+--- |--------|--------|
 HU01|        |
 HU02|        |
-HU03|        |
-HU04|        |
+[HU03](https://github.com/juanpa10/TSDC_Vinyl/issues/5)| Consultar el listado de artistas| Felipe Rivera|
+[HU04](https://github.com/juanpa10/TSDC_Vinyl/issues/6)| Consultar la información detallada de un artista| Felipe Rivera|
 HU05|        |
 HU06|        |
 HU07|        |
