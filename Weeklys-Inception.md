@@ -33,4 +33,6 @@ Fecha / Hora / Lugar | Lunes 14 de octubre de 2024, 6:40 pm, por Slack|
 |                |Realizar la estimación de HUs| 
 |                |Asignación de HU a milestones|
 |                |Realizar retrospectiva se la iteración de inception|
+|                |Realizar ajustes al prototipo, mejorar navegacion|
+|                |Completar la documentacion del backlog|
 
