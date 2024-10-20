@@ -30,6 +30,6 @@ HU  | Nombre | Dev |
 
 HU  | Nombre | Dev |
 --- |--------|--------|
-HU06|        |
+[HU06](https://github.com/juanpa10/TSDC_Vinyl/issues/6)| Consultar Información Detallada de Coleccionistas | Karen Tarazona |
 [HU07](https://github.com/juanpa10/TSDC_Vinyl/issues/7)| Crear Album| Willian Piarpuzan|
 [HU08](https://github.com/juanpa10/TSDC_Vinyl/issues/8)| Asociar Track a Album| Willian Piarpuzan|
