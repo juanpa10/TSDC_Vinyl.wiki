@@ -15,9 +15,9 @@ Sprint 01
 
 HU  | Nombre | Dev |
 --- |--------|--------|
-HU01|        |
-[HU03](https://github.com/juanpa10/TSDC_Vinyl/issues/5)| Consultar el listado de artistas| Felipe Rivera|
-HU05|        |
+[HU01](https://github.com/juanpa10/TSDC_Vinyl/issues/1)| Consultar Catálogo de Albunes| Juan Camacho|
+[HU03](https://github.com/juanpa10/TSDC_Vinyl/issues/3)| Consultar el listado de artistas| Felipe Rivera|
+[HU05](https://github.com/juanpa10/TSDC_Vinyl/issues/5)| Consultar Listado de Coleccionistas| Karen Tarazona|
 
 Sprint 02
 
