@@ -21,15 +21,15 @@ HU05|        |
 
 Sprint 02
 
-HU  | Nombre |
---- |--------|
+HU  | Nombre | Dev |
+--- |--------|--------|
 HU02|        |
 HU04|        |
 
 Sprint 03
 
-HU  | Nombre |
---- |--------|
+HU  | Nombre | Dev |
+--- |--------|--------|
 HU06|        |
 HU07|        |
 HU08|        |
