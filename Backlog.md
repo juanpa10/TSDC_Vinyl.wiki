@@ -1,4 +1,4 @@
-Backlog
+## Backlog
 
 HU  | Nombre |
 --- |--------|
@@ -11,7 +11,7 @@ HU  | Nombre |
 [HU07](https://github.com/juanpa10/TSDC_Vinyl/issues/7)| Crear Album      |
 [HU08](https://github.com/juanpa10/TSDC_Vinyl/issues/8)| Asociar Track a Album      |
 
-Sprint 01
+## Sprint 01
 
 HU  | Nombre | Dev |
 --- |--------|--------|
@@ -19,14 +19,14 @@ HU  | Nombre | Dev |
 [HU03](https://github.com/juanpa10/TSDC_Vinyl/issues/3)| Consultar el listado de artistas| Felipe Rivera|
 [HU05](https://github.com/juanpa10/TSDC_Vinyl/issues/5)| Consultar Listado de Coleccionistas| Karen Tarazona|
 
-Sprint 02
+## Sprint 02
 
 HU  | Nombre | Dev |
 --- |--------|--------|
-HU02|        |
-HU04|        |
+[HU02](https://github.com/juanpa10/TSDC_Vinyl/issues/2)| Consultar Información Detallada de un Álbum| Juan Camacho|
+[HU04](https://github.com/juanpa10/TSDC_Vinyl/issues/4)| Consultar Información Detallada de un Artista | Felipe Rivera |
 
-Sprint 03
+## Sprint 03
 
 HU  | Nombre | Dev |
 --- |--------|--------|
