@@ -31,5 +31,5 @@ Sprint 03
 HU  | Nombre | Dev |
 --- |--------|--------|
 HU06|        |
-HU07|        |
-HU08|        |
+[HU07](https://github.com/juanpa10/TSDC_Vinyl/issues/7)| Crear Album| Willian Piarpuzan|
+[HU08](https://github.com/juanpa10/TSDC_Vinyl/issues/8)| Asociar Track a Album| Willian Piarpuzan|
