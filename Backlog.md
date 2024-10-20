@@ -6,10 +6,10 @@ HU  | Nombre |
 [HU02](https://github.com/juanpa10/TSDC_Vinyl/issues/2)| Consultar Información Detallada de un Álbun       |
 [HU03](https://github.com/juanpa10/TSDC_Vinyl/issues/3)| Consultar el listado de artistas|
 [HU04](https://github.com/juanpa10/TSDC_Vinyl/issues/4)| Consultar la información detallada de un artista|
-[HU05](https://github.com/juanpa10/TSDC_Vinyl/issues/5)|        |
-[HU06](https://github.com/juanpa10/TSDC_Vinyl/issues/6)|        |
-[HU07](https://github.com/juanpa10/TSDC_Vinyl/issues/7)|  Crear Album      |
-[HU08](https://github.com/juanpa10/TSDC_Vinyl/issues/8)|  Asociar Track a Album      |
+[HU05](https://github.com/juanpa10/TSDC_Vinyl/issues/5)| Consultar Listado de Coleccionistas   |
+[HU06](https://github.com/juanpa10/TSDC_Vinyl/issues/6)| Consultar la Información Detallada de Coleccionistas       |
+[HU07](https://github.com/juanpa10/TSDC_Vinyl/issues/7)| Crear Album      |
+[HU08](https://github.com/juanpa10/TSDC_Vinyl/issues/8)| Asociar Track a Album      |
 
 Sprint 01
 
