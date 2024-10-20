@@ -8,8 +8,8 @@ HU02|        |
 [HU04](https://github.com/juanpa10/TSDC_Vinyl/issues/6)| Consultar la información detallada de un artista|
 HU05|        |
 HU06|        |
-HU07|        |
-HU08|        |
+[HU07](https://github.com/juanpa10/TSDC_Vinyl/issues/7)|  Crear Album      |
+[HU08](https://github.com/juanpa10/TSDC_Vinyl/issues/8)|  Asociar Track a Album      |
 
 Sprint 01
 
