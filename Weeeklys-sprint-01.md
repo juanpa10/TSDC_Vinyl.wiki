@@ -15,6 +15,4 @@ Fecha / Hora | Lunes 21 de octubre de 2024, 6:40 pm |
 |                |Especificación de las historias de usuario 
 |                |Configuración del proyecto en Heroku|
 |                |Documentación de la Wiki|
-**Video**        |[weekly semana 01](https://uniandes-my.sharepoint.com/:v:/g/personal/k_tarazonaj_uniandes_edu_co/EeOQV9bt-NROlhr1XGJBH1gBo-NaQ-no-cdpXxPKUlQgOA?e=0fW2jc)|
-
 ________________________________________________________________________________________________________________________________________________________
