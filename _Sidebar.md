@@ -6,6 +6,8 @@
 ----------
 ### Sprint 01
 * [Weeeklys sprint 01](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-sprint-01)
+* [Diseño de la arquitectura]()
+* [Estrategia de pruebas]()
 * [Retrospectiva sprint 01](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-01)
 ----------
 ### Sprint 02
