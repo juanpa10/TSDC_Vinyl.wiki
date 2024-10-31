@@ -9,7 +9,7 @@
 * [Diseño de la arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/k_tarazonaj_uniandes_edu_co/ESpfl-HCzZxJvK3z82hRQeEBS_rwMGosR9cUkE21CC4Tlg?e=wMhybJ)
 * [Estrategia de pruebas](https://github.com/juanpa10/TSDC_Vinyl/wiki/Estrategia-de-pruebas-Iteraci%C3%B3n-I)
 * [Retrospectiva sprint 01](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-01)
-* [Entrega sprint 1](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-01)
+* [Entrega sprint 1](https://github.com/juanpa10/TSDC_Vinyl/wiki/Entrega-Sprint-1)
 ----------
 ### Sprint 02
 * [Weeeklys sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-sprint-02)
