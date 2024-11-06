@@ -16,15 +16,16 @@ HU  | Nombre |
 HU  | Nombre | Dev |
 --- |--------|--------|
 [HU01](https://github.com/juanpa10/TSDC_Vinyl/issues/1)| Consultar Catálogo de Albunes| Juan Camacho|
+[HU02](https://github.com/juanpa10/TSDC_Vinyl/issues/2)| Consultar Información Detallada de un Álbum| Juan Camacho|
 [HU03](https://github.com/juanpa10/TSDC_Vinyl/issues/3)| Consultar el listado de artistas| Felipe Rivera|
-[HU05](https://github.com/juanpa10/TSDC_Vinyl/issues/5)| Consultar Listado de Coleccionistas| Karen Tarazona|
+[HU04](https://github.com/juanpa10/TSDC_Vinyl/issues/4)| Consultar Información Detallada de un Artista | Felipe Rivera |
 
 ## Sprint 02
 
 HU  | Nombre | Dev |
 --- |--------|--------|
-[HU02](https://github.com/juanpa10/TSDC_Vinyl/issues/2)| Consultar Información Detallada de un Álbum| Juan Camacho|
-[HU04](https://github.com/juanpa10/TSDC_Vinyl/issues/4)| Consultar Información Detallada de un Artista | Felipe Rivera |
+[HU05](https://github.com/juanpa10/TSDC_Vinyl/issues/5)| Consultar Listado de Coleccionistas| Karen Tarazona|
+
 
 ## Sprint 03
 
