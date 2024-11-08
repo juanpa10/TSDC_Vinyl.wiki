@@ -13,6 +13,8 @@
 ----------
 ### Sprint 02
 * [Weeeklys sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-sprint-02)
+* [Diseño de la arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/k_tarazonaj_uniandes_edu_co/ETWYyaKOgAtBhZ1iJdXvK-sBfqUGqCnJp-Hvl2_crsfj0g?e=7kbosM)
+* [Estrategia de pruebas](https://github.com/juanpa10/TSDC_Vinyl/wiki/Estrategia-de-pruebas-Iteraci%C3%B3n-I)
 * [Retrospectiva sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-02)
 ----------
 ### Sprint 03
