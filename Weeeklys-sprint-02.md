@@ -1,5 +1,3 @@
-Weeeklys sprint 02
-
 ## Bitacora Weekly meeting 05
 
 Fecha / Hora | Lunes 4 de Noviembre de 2024, 6:40 pm |
