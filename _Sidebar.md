@@ -8,8 +8,8 @@
 * [Weeeklys sprint 01](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-sprint-01)
 * [Diseño de la arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/k_tarazonaj_uniandes_edu_co/ETWYyaKOgAtBhZ1iJdXvK-sBfqUGqCnJp-Hvl2_crsfj0g?e=7kbosM)
 * [Estrategia de pruebas](https://github.com/juanpa10/TSDC_Vinyl/wiki/Estrategia-de-pruebas-Iteraci%C3%B3n-I)
-* [Retrospectiva sprint 01](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-01)
 * [Release sprint 1](https://github.com/juanpa10/TSDC_Vinyl/wiki/release-Sprint-1)
+* [Retrospectiva sprint 01](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-01)
 * [Análisis de la Iteración 1](https://github.com/juanpa10/TSDC_Vinyl/wiki/Analisis-Iteraci%C3%B3n-I)
 ----------
 ### Sprint 02
