@@ -4,7 +4,7 @@
 
 ### Reflexión de la estimación de la iteración 1 
 
-Se observa que todas las historias de usuario y tareas que se planearon para el sprint 1 se cerraron dentro del tiempo del milestone, teniendo una cadencia de cierre apropiada a la capacidad.
+Se observa que todas las historias de usuario y tareas que se planearon para el sprint 1 se cerraron dentro del tiempo del milestone, teniendo una cadencia de cierre apropiada a la capacidad. En general de asumió inicialmente un compromiso menos dado el desconocimiento de la tecnologia y del proceso de desarrollo en moviles, posteriormente de avanzo mucho mas de lo esperado.
 
 Por otra parte se puede observar que: 
  
