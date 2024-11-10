@@ -10,7 +10,7 @@
 
 |Id|Título|
 |--|------|
-|[Issue_03](https://github.com/juanpa10/TSDC_Vinyl/issues/45)|Al hacer click en atras desde el menu de coleccionistas, artistas y albumen se sale de la aplicación.| 
+|[Issue_03](https://github.com/juanpa10/TSDC_Vinyl/issues/45)|Espaciado entre la imagen de listado y los datos del listado| 
 
 * [Documento informe pruebas de rendimiento](https://uniandes-my.sharepoint.com/:w:/g/personal/yf_rivera1851_uniandes_edu_co/EUgwFnMaaJ5KqTKD9n44CNQB5BZ2LvfLeda-tFvUSOzOTg?e=15h8HC)
 
