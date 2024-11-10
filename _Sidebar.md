@@ -10,7 +10,7 @@
 * [Estrategia de pruebas](https://github.com/juanpa10/TSDC_Vinyl/wiki/Estrategia-de-pruebas-Iteraci%C3%B3n-I)
 * [Retrospectiva sprint 01](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-01)
 * [Release sprint 1](https://github.com/juanpa10/TSDC_Vinyl/wiki/release-Sprint-1)
-* [Analisis de la Iteración 1]
+* [Análisis de la Iteración 1](https://github.com/juanpa10/TSDC_Vinyl/wiki/Analisis-Iteraci%C3%B3n-I)
 ----------
 ### Sprint 02
 * [Weeeklys sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-sprint-02)
