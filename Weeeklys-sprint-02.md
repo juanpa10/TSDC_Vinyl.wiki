@@ -18,7 +18,7 @@ ________________________________________________________________________________
 
 ## Bitacora Weekly meeting 06
 
-Fecha / Hora | Lunes 13 de Noviembre de 2024, 6:40 pm |
+Fecha / Hora | Lunes 11 de Noviembre de 2024, 6:40 pm |
 ------|-|
 **Participantes**|Felipe Rivera      
 |                |Juan Pablo Camacho |
