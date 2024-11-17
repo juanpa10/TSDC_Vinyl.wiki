@@ -17,7 +17,7 @@
 * [Cumplimiento de Milestone Entrega](https://github.com/juanpa10/TSDC_Vinyl/wiki/Cumplimiento-de-Milestone-Entrega)
 * [Diseño de la arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/k_tarazonaj_uniandes_edu_co/EUJhBE5ZKtdAuqTzyaeD-ZUB19D60crLFzX3jybf79AACQ?e=lH8kBa)
 * [Documentación de pruebas](https://github.com/juanpa10/TSDC_Vinyl/wiki/Documentaci%C3%B3n-pruebas-Iteraci%C3%B3n-2)
-* [Perfilamiento Aplicación y micro-optimizaciones]()
+* [Perfilamiento Aplicación y micro-optimizaciones](https://github.com/juanpa10/TSDC_Vinyl/wiki/Perfilamiento-aplicacion-y-micro%E2%80%90optimizaciones)
 * [Release sprint 2](https://github.com/juanpa10/TSDC_Vinyl/wiki/Release-sprint-2)
 * [Análisis de la Iteración 1](https://github.com/juanpa10/TSDC_Vinyl/wiki/Analisis-Iteraci%C3%B3n-I)
 * [Retrospectiva sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-02)
