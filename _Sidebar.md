@@ -10,13 +10,14 @@
 * [Estrategia de pruebas](https://github.com/juanpa10/TSDC_Vinyl/wiki/Estrategia-de-pruebas-Iteraci%C3%B3n-I)
 * [Release sprint 1](https://github.com/juanpa10/TSDC_Vinyl/wiki/release-Sprint-1)
 * [Retrospectiva sprint 01](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-01)
-* [Análisis de la Iteración 1](https://github.com/juanpa10/TSDC_Vinyl/wiki/Analisis-Iteraci%C3%B3n-I)
+
 ----------
 ### Sprint 02
 * [Weeeklys sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-sprint-02)
 * [Diseño de la arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/k_tarazonaj_uniandes_edu_co/EUJhBE5ZKtdAuqTzyaeD-ZUB19D60crLFzX3jybf79AACQ?e=lH8kBa)
 * [Documentación de pruebas](https://github.com/juanpa10/TSDC_Vinyl/wiki/Documentaci%C3%B3n-pruebas-Iteraci%C3%B3n-2)
 * [Release sprint 2](https://github.com/juanpa10/TSDC_Vinyl/wiki/Release-sprint-2)
+* [Análisis de la Iteración 1](https://github.com/juanpa10/TSDC_Vinyl/wiki/Analisis-Iteraci%C3%B3n-I)
 * [Retrospectiva sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-02)
 ----------
 ### Sprint 03
