@@ -1,11 +1,10 @@
-## [Documento de Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/k_tarazonaj_uniandes_edu_co/EUsM5DNYvzpAqxLwfeZKSS4Bng273LCvVWVIDl0rGYhqOA?e=B8uRCO)
+## [Documento de Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/k_tarazonaj_uniandes_edu_co/EYzqdeef4DFPmy6qKhlZOVoBHCF1Wu9A1jkEFdKX3ihXoA?e=Pe0IEt)
 
 ## Artefactos de pruebas 
 
 * Evidencia de pruebas automatizadas
 ![Imagen Test 01](https://github.com/user-attachments/assets/31630456-dcdb-478e-8a3e-0eb183374ff2)
 ![Imagen Test 02](https://github.com/user-attachments/assets/7192310e-415a-4d72-b4c2-57f77e474aec)
-
 
 * [Inventario de pruebas manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/k_tarazonaj_uniandes_edu_co/EQDoKTLVg5FLn9uRVdChqDcBGXcALAH2T8KKdTwM1EATEQ?e=t3dctx)
 
