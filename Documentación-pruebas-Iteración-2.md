@@ -15,8 +15,4 @@
 |--|------|
 |[Issue_03](https://github.com/juanpa10/TSDC_Vinyl/issues/49)|Espaciado entre la imagen de listado y los datos del listado| 
 
-* [Documento informe pruebas de rendimiento](https://uniandes-my.sharepoint.com/:w:/g/personal/yf_rivera1851_uniandes_edu_co/EUgwFnMaaJ5KqTKD9n44CNQB2iI_IC3ChxX556KlTb1EZA?e=VmGYKO)
-
-* Detalle de las micro-optimizaciones realizadas
-
 
