@@ -24,12 +24,12 @@
 ----------
 ### Sprint 03
 * [Weeeklys sprint 03](https://github.com/juanpa10/TSDC_Vinyl/wiki/Weeeklys-sprint-03)
-* [Retrospectiva sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-02)
 * [Cumplimiento de Milestone Entrega](https://github.com/juanpa10/TSDC_Vinyl/wiki/Cumplimiento-de-Milestone-Entrega)
 * [Diseño de la arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/k_tarazonaj_uniandes_edu_co/EV2l5VF9LVpIgSFCLVfSXz4Bl1AUThazWtx-aF3GvekUeQ?e=xsgjfz)
 * [Documentación de pruebas](https://github.com/juanpa10/TSDC_Vinyl/wiki/Documentaci%C3%B3n-pruebas-Iteraci%C3%B3n-2)
 * [Perfilamiento Aplicación y micro-optimizaciones](https://github.com/juanpa10/TSDC_Vinyl/wiki/Perfilamiento-aplicacion-y-micro%E2%80%90optimizaciones)
-* [Release sprint 2](https://github.com/juanpa10/TSDC_Vinyl/wiki/Release-sprint-2)
-* [Análisis de la Iteración 2](https://github.com/juanpa10/TSDC_Vinyl/wiki/Analisis-Iteraci%C3%B3n-I)
+* [Release sprint 3](https://github.com/juanpa10/TSDC_Vinyl/wiki/Release-sprint-2)
+* [Análisis de la Iteración 2](https://github.com/juanpa10/TSDC_Vinyl/wiki/Analisis-Iteraci%C3%B3n-2)
+* [Retrospectiva sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-02)
 
 ----------
