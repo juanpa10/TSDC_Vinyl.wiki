@@ -7,7 +7,7 @@ Retrospectiva sprint 02
 |Aspecto|Acción|
 |-------|------|
 |Runiones| Mantener las reuniones de inicio de la semana para alineación y responsabilidades de la semana.
-|Comunicación| Estar más pendiente de slack y contestar de acuerdo con las horas acordadas |
 |Calidad del trabajo | Preparar mejor los avances de las entregas con el fin de recibir retroalimentaciones tempranas de la Iteración|
 |                    | Revisar los detalles de cada entrega con el fin de tener una mejor calidad del trabajo |
+|                    | Realizar mas pruebas unitarias y E2E|
 
