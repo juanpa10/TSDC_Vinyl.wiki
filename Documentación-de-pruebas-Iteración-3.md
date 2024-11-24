@@ -14,4 +14,4 @@
 
 |Id|Título|
 |--|------|
-|[Issue_04](https://github.com/juanpa10/TSDC_Vinyl/issues/49)|Espaciado entre la imagen de listado y los datos del listado| 
+|[Issue_04](https://github.com/juanpa10/TSDC_Vinyl/issues/62)|Tamaño de los objetos tactiles [Accesibilidad]| 
