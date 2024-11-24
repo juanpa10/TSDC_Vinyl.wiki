@@ -28,7 +28,7 @@
 * [Diseño de la arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/k_tarazonaj_uniandes_edu_co/EUR506hP6zxFlXF27YqnKc0B0lToK74s21DS4EKY8tdsXA?e=LhayNR)
 * [Documentación de pruebas](https://github.com/juanpa10/TSDC_Vinyl/wiki/Documentaci%C3%B3n-de-pruebas-Iteraci%C3%B3n-3)
 * [Perfilamiento Aplicación y micro-optimizaciones](https://github.com/juanpa10/TSDC_Vinyl/wiki/Perfilamiento-aplicaci%C3%B3n-y-micro%E2%80%90optimizaciones-Iteraci%C3%B3n-3)
-* [Release sprint 3](https://github.com/juanpa10/TSDC_Vinyl/wiki/Release-sprint-2)
+* [Release sprint 3](https://github.com/juanpa10/TSDC_Vinyl/wiki/Release-Sprint-3)
 * [Análisis de la Iteración 2](https://github.com/juanpa10/TSDC_Vinyl/wiki/Analisis-Iteraci%C3%B3n-2)
 * [Retrospectiva sprint 02](https://github.com/juanpa10/TSDC_Vinyl/wiki/Retrospectiva-sprint-02)
 
