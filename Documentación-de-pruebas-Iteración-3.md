@@ -15,3 +15,5 @@
 |Id|Título|
 |--|------|
 |[Issue_04](https://github.com/juanpa10/TSDC_Vinyl/issues/62)|Tamaño de los objetos tactiles [Accesibilidad]| 
+|[Issue_05](https://github.com/juanpa10/TSDC_Vinyl/issues/63)|Etiquetas de contenido [Accesibilidad]| 
+|[Issue_06](https://github.com/juanpa10/TSDC_Vinyl/issues/64)|Ajuste de Texto [Accesibilidad] | 
