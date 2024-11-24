@@ -1,5 +1,5 @@
 Retrospectiva sprint 02
-
+![image](https://github.com/user-attachments/assets/9b18d7b7-be06-49d0-932b-4ae3d780e1ff)
 
 [Tablero Miro Retrospectiva](https://miro.com/app/board/uXjVLDeCFrI=/)
 
