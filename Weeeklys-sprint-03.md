@@ -33,4 +33,4 @@ Fecha / Hora | Lunes 25 de Noviembre de 2024, 6:40 pm |
 |                |Actualizar el plan de pruebas|
 |                |Actualizar el plan la arquitectura|
 |                |Documentación de la Wiki|
-|                |Realizar ajustes de acuerdo con la retroalimentación dada del avance de la entrega 2|
+|                |Realizar ajustes de acuerdo con la retroalimentación dada del avance de la entrega 3|
