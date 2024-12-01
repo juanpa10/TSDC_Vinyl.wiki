@@ -2,7 +2,7 @@
 
 ## Artefactos de pruebas 
 
-* [Evidencia de pruebas exploratorias con Monkey / de analisis UI y accesibilidad con Firebase](https://uniandes-my.sharepoint.com/:w:/g/personal/yf_rivera1851_uniandes_edu_co/EYS_vojFxKlNkanTcRE4nakB6CAs-4TMBypPyisrWnSfyg?e=pggemL) 
+* [Evidencia de pruebas exploratorias con Monkey / de analisis UI y accesibilidad con Firebase](https://uniandes-my.sharepoint.com/:b:/g/personal/k_tarazonaj_uniandes_edu_co/Ean-4-m8g0lDvkK42PmAQrkBmU9s0uVWXxcqOw619tvh1A?e=a9qfpv) 
 
 * Evidencia de pruebas automatizadas
 ![Imagen Test 01](https://github.com/user-attachments/assets/31630456-dcdb-478e-8a3e-0eb183374ff2)
