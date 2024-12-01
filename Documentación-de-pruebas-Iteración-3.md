@@ -7,6 +7,8 @@
 * Evidencia de pruebas automatizadas
 ![Imagen Test 01](https://github.com/user-attachments/assets/31630456-dcdb-478e-8a3e-0eb183374ff2)
 ![Imagen Test 02](https://github.com/user-attachments/assets/7192310e-415a-4d72-b4c2-57f77e474aec)
+![image](https://github.com/user-attachments/assets/1d5a7f9e-cee4-42ec-962a-87e994e34a28)
+
 
 * [Inventario de pruebas manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/k_tarazonaj_uniandes_edu_co/EQDoKTLVg5FLn9uRVdChqDcBGXcALAH2T8KKdTwM1EATEQ?e=t3dctx)
 
