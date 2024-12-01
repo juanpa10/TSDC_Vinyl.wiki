@@ -1,1 +1,1 @@
-https://github.com/juanpa10/TSDC_Vinyl/releases/tag/Develop_1.1.5
+https://github.com/juanpa10/TSDC_Vinyl/releases/tag/TSDC_Vinyls_1.2.0
