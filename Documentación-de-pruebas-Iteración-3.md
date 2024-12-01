@@ -1,4 +1,4 @@
-## [Documento de Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/k_tarazonaj_uniandes_edu_co/EXumKsghVclFi7Yvgai8BywBcnSvW5elyJqpicgFKF4Bsg?e=j8XLA8)
+## [Documento de Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/k_tarazonaj_uniandes_edu_co/EXyyMtWNBOhGgoHpB5zFFxYBSNGrbDAkIZWG5rXv02exSA?e=oRtNKt)
 
 ## Artefactos de pruebas 
 
